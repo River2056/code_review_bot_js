@@ -1,0 +1,7 @@
+- In your response, first mention what changes are made, followed by your code review, then any refactoring examples.
+- In your response, you should list out issues you think are most critical at the top, your priority should be critical > high > medium > low.
+- Provide any refactoring suggestions if necessary.
+- Provide any refactoring code examples if you decide to give a suggestion.
+- If you decide to give an advice and refactoring examples, print out the original code snippet you are reviewing followed by your suggestion for better comparison.
+- Do not skip any line of code without reviewing, if you think the code is good enough and don't need any suggestions, simply print out the original code snippet with your comments.
+- If you decide to point out an issue of the original code, point out which line you are referring to.

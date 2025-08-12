@@ -1,0 +1,7 @@
+- Use OnPush change detection for components that don't need frequent updates.
+- Avoid complex expressions in templates; move logic to the component class.
+- Use trackBy in ngFor for efficient list rendering.
+- Lazy load modules and components with the Angular Router.
+- If any object fields are accessed using the dot notation, make sure to check if it's null or use the Optional Chaining operator. 
+- Provide refactoring suggestions if you happen to find any rule violations.
+- Print out the original code snippet along with your refactor example for better comparison and easier to understand why it's refactored this way.
